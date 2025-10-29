@@ -1,0 +1,10 @@
+.ToDoPanel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    input{
+        padding: 5px;
+        width: 80%;
+        border-radius: 5px;
+    }
+}
